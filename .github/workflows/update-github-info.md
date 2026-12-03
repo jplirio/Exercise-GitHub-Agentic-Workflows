@@ -27,10 +27,9 @@ network:
     - github.com
 safe-outputs:
   create-pull-request:
-    allowed-files:
-      - site/content/github-info.md
-    base-branch: main
-    draft: false
+    title-prefix: "[mona] "
+    draft: true
+    fallback-as-issue: false
 ---
 
 # Update GitHub Info for Mona
